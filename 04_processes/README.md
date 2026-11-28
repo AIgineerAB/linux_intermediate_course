@@ -29,6 +29,9 @@ ps -a
 
 # aux - all processes, exteneded info in user firendly format and includes daemons
 ps aux
+
+# show process that update live
+top
 ```
 
 
