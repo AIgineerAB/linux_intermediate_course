@@ -85,7 +85,20 @@ cat /etc/passwd | grep bash | sort | uniq -c &
 jobs -l
 ```
 
+## Kill a process 
 
+```bash 
+sleep 500 &
+# to check PID
+ps 
+
+# SIGTERM
+kill <PID>
+
+# SIGKILL
+kill -9 <PID>
+
+```
 
 <!-- bg and fg 
 what happens when opening new terminal?
