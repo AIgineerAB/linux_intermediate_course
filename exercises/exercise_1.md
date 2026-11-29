@@ -4,11 +4,25 @@ In this exercise, you will go more into system administration such as user manag
 
 ## 0. User management
 
-a)
+Now you'll practice some basic user management in linux
 
-b)
+a) Start with creating 3 users Anna, Bob and Carin
 
-c)
+b) Give Anna and Bob a password 
+
+c) Check `/etc/shadow` file on all 3 users password informations. What do each field mean?
+
+d) Check all of the users in `/etc/passwd`, what do each field mean? 
+
+e) Use Anna to SSH in and change the password as the user Anna 
+
+f) Anna has forgotten her password and asks you to help reset it. 
+
+g) Make Bob's account expire. Try login with Bob. Make the account active again and login with Bob. 
+
+h) Give Bob sudo privileges. Try to view a file that requires root privileges with Bob
+
+i) Now use your account to logout Bob from his session and then delete Anna, Bob and Carin.
 
 ## 1.
 
