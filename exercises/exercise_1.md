@@ -38,7 +38,7 @@ d) Start 3 pings in the background
 
 e) Then kill all of them using `pkill ping`
 
-## 2. Logging
+## 2. Log files
 
 We'll firstly investigate `/var/log`
 
@@ -80,13 +80,29 @@ e) Same as d but filter out different log levels one by one. Here are the log le
 | **`ERROR`**    | High       | A specific task or command failed            |
 | **`CRITICAL`** | Highest    | Fatal failure; program must stop             |
 
-## 3. Theory questions
+f) Search for all logrotated files in /var/log
 
-a)
+<!-- As all logrotation files in RHEL is configured with dateext by default  -->
 
-b)
+## 3. Logging with journalctl
 
-c)
+a) Check in /run/log and /var/log to see if the journal logs are volatile or persistent.
+
+b) Go find the journal directory and run `head -n 5` on system.journal. As you can see the format is in binaries and head is basically trying to translate it to text, which gives out gibberish. This is because system.journal encodes raw numbers, offsets, and compressed data rather than text characters.
+
+d) Find out who opened a sudo session the last hour?
+
+e) Check gdm or sshd since today 
+
+f) View the newest 20 journal entries in reverse chronological order (newest at the top). 
+
+g) journald forwards the messages to rsyslog that writes them to these log files
+- /var/log/messages
+- /var/log/secure
+- /var/log/cron
+
+Cross check to see if you can find the logs in journalctl also in the various log files.
+
 
 ## Glossary
 
