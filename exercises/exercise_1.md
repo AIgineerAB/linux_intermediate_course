@@ -38,17 +38,47 @@ d) Start 3 pings in the background
 
 e) Then kill all of them using `pkill ping`
 
-
 ## 2. Logging
 
 We'll firstly investigate `/var/log`
 
-a) Go to /var/log - list and filter for boot.log and dnf.log. Which of these can your regular user read? 
+a) Go to /var/log - list and filter for boot.log and dnf.log. Which of these can your regular user read?
 
 b) Print both of these files to the terminal
 
-c) 
+c) Use less with -R flag to open boot.log with correct color coding. If the file is empty, it means that it has just logrotated, so then you could pick a logrotated boot.log instead. Then inside of less and try these to navigate
 
+| command              | explanation                                                       |
+| -------------------- | ----------------------------------------------------------------- |
+| j or ↓               | down 1 line                                                       |
+| k or ↑               | up 1 line                                                         |
+| f or ctrl+f or space | forward one window                                                |
+| g                    | to top                                                            |
+| G                    | to end                                                            |
+| 30g                  | jump to line 30                                                   |
+| 5j                   | 5 lines down                                                      |
+| /error               | forward search for error                                          |
+| ?error               | backward search                                                   |
+| n                    | go next match                                                     |
+| N                    | previous match                                                    |
+| &error + enter       | filter only lines containing error, press &+enter to clear filter |
+| -N                   | toggle line number                                                |
+| -S                   | toggle line wrapping                                              |
+| -i                   | toggle case-insensitive searching                                 |
+
+You may not have error so just search for something else like boot.
+
+d) Now use `less -R` to open dnf.log. Filter out all critical errors.
+
+e) Same as d but filter out different log levels one by one. Here are the log levels and their meaning
+
+| Level          | Severity   | Meaning                                      |
+| :------------- | :--------- | :------------------------------------------- |
+| **`DEBUG`**    | Lowest     | Detailed diagnostic info for troubleshooting |
+| **`INFO`**     | Normal     | Routine events confirming normal operation   |
+| **`WARNING`**  | Low/Medium | Unexpected issue, but the program continues  |
+| **`ERROR`**    | High       | A specific task or command failed            |
+| **`CRITICAL`** | Highest    | Fatal failure; program must stop             |
 
 ## 3. Theory questions
 
