@@ -92,17 +92,17 @@ b) Go find the journal directory and run `head -n 5` on system.journal. As you c
 
 d) Find out who opened a sudo session the last hour?
 
-e) Check gdm or sshd since today 
+e) Check gdm or sshd since today
 
-f) View the newest 20 journal entries in reverse chronological order (newest at the top). 
+f) View the newest 20 journal entries in reverse chronological order (newest at the top).
 
 g) journald forwards the messages to rsyslog that writes them to these log files
+
 - /var/log/messages
 - /var/log/secure
 - /var/log/cron
 
 Cross check to see if you can find the logs in journalctl also in the various log files.
-
 
 ## Glossary
 
@@ -111,7 +111,7 @@ Fill in this table either by copying this into your own markdown file or copy it
 | terminology        | explanation |
 | ------------------ | ----------- |
 | log                |             |
-|                    |             |
+| /var/log/messages  |             |
 | process            |             |
 | nohup              |             |
 | thread             |             |
@@ -124,10 +124,10 @@ Fill in this table either by copying this into your own markdown file or copy it
 | ps                 |             |
 | pstree             |             |
 | kill               |             |
-|                    |             |
-|                    |             |
+| /var/log/secure    |             |
+| journald           |             |
 | lsof               |             |
-|                    |             |
+| journalctl         |             |
 | nice               |             |
 | signals            |             |
 | SIGTERM            |             |
@@ -139,5 +139,5 @@ Fill in this table either by copying this into your own markdown file or copy it
 | wait()             |             |
 | exit()             |             |
 | zombie process     |             |
-|                    |             |
+| log level          |             |
 |                    |             |
