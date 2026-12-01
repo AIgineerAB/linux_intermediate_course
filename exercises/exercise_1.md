@@ -8,23 +8,35 @@ Now you'll practice some basic user management in linux
 
 a) Start with creating 3 users Anna, Bob and Carin
 
-b) Give Anna and Bob a password 
+b) Give Anna and Bob a password
 
 c) Check `/etc/shadow` file on all 3 users password informations. What do each field mean?
 
-d) Check all of the users in `/etc/passwd`, what do each field mean? 
+d) Check all of the users in `/etc/passwd`, what do each field mean?
 
-e) Use Anna to SSH in and change the password as the user Anna 
+e) Use Anna to SSH in and change the password as the user Anna
 
-f) Anna has forgotten her password and asks you to help reset it. 
+f) Anna has forgotten her password and asks you to help reset it.
 
-g) Make Bob's account expire. Try login with Bob. Make the account active again and login with Bob. 
+g) Make Bob's account expire. Try login with Bob. Make the account active again and login with Bob.
 
 h) Give Bob sudo privileges. Try to view a file that requires root privileges with Bob
 
 i) Now use your account to logout Bob from his session and then delete Anna, Bob and Carin.
 
-## 1.
+## 1. Processes
+
+a) Use the ping command to ping duckduckgo.com. Is this process in the foreground or background?
+
+b) Interrupt this process
+
+c) Now run the ping in the foreground first and then stop it with ctrl+z and then move it to run in the background.
+
+d) Kill the job by `kill %n`
+
+d) Start 3 pings in the background
+
+e) Then kill all of them using `pkill ping`
 
 ## 3. Theory questions
 
