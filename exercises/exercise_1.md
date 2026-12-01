@@ -38,6 +38,18 @@ d) Start 3 pings in the background
 
 e) Then kill all of them using `pkill ping`
 
+
+## 2. Logging
+
+We'll firstly investigate `/var/log`
+
+a) Go to /var/log - list and filter for boot.log and dnf.log. Which of these can your regular user read? 
+
+b) Print both of these files to the terminal
+
+c) 
+
+
 ## 3. Theory questions
 
 a)
