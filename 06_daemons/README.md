@@ -1,9 +1,5 @@
 # Daemons
 
-<a href="" target="_blank">
-  <img src="https://github.com/kokchun/assets/blob/main/FOLDER_NAME/.png?raw=true" alt="DESCRIPTION" width="600">
-</a>
-
 ## What are daemons?
 
 Daemons are background programs that run continuously without direct without user interactions. They handle essential system tasks and services.
