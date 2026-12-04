@@ -14,7 +14,7 @@
 
 **part 3 - TCP/IP model**
 
-<a href="" target="_blank">
+<a href="https://youtu.be/POfSyswKXoQ" target="_blank">
   <img src="https://github.com/kokchun/assets/blob/main/linux/tcp_ip.png?raw=true" alt="ip addresses" width="600">
 </a>
 
