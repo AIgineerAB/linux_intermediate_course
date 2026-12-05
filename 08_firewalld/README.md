@@ -1,7 +1,7 @@
 # Firewall
 
-<a href="" target="_blank">
-  <img src="https://github.com/kokchun/assets/blob/main/FOLDER_NAME/.png?raw=true" alt="DESCRIPTION" width="600">
+<a href="https://youtu.be/lk7p6JpaBZ4" target="_blank">
+  <img src="https://github.com/kokchun/assets/blob/main/linux/firewall.png?raw=true" alt="firewall in linux" width="600">
 </a>
 
 A firewall is a system that controls network traffic by allowing or disallowing packets based on a set of rules. The linux daemon firewalld 
