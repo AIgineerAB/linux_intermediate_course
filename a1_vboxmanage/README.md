@@ -22,11 +22,6 @@ If VBoxManage doesn't exist you'll need to add a path to it.
 3. add C:\Program Files\Oracle\VirtualBox
 4. click ok and reopen a terminal
 
-Shutdown your VM and then run this to clone it
-
-```bash
-VBoxManage clonevm "<your_vm_name>" --name "oracle_linux_nfs_server" --register
-```
 
 **In mac**
 
@@ -45,4 +40,47 @@ source ~/.zshrc
 VBoxManage --version
 ```
 
+## Manage disk size
 
+```bash
+# list hdd hard drives
+VBoxManage list hdds
+
+VBoxManage showmediuminfo disk <UID or path>
+```
+
+This shows your disks capacity, size on disk and if it is dynamic or not. Dynamic means it will grow to take more space on your hosts disk. However to reclaim space you need to go into the VM and fill all available space with zeros 
+
+```bash 
+# first check available space
+df -h
+
+sudo dd if=/dev/zero of=/zerofile bs=1M
+
+df -h
+
+# removes the zerofile
+sudo rm /zerofile
+
+df -h
+```
+
+The first command can be broken up like this 
+- dd - low lvl copy tool
+- if=/dev/zero - input file is special file zero which produces endless stream of zero bytes
+- of=/zerofile - output file that keeps growing with zero bytes
+- bs=1M - block size 1M making dd copy 1M of zeros each time
+
+After you've run these commands - shutdown the VM and run the following on your host machine to reclaim the space. You need to do this as a dynamically allocated VDI only grows and the VDI file on the host doesn't shrink automatically. 
+
+```bash
+VBoxManage modifymedium disk "<UUID or path>" --compact
+```
+
+## Clone a VM
+
+Shutdown your VM and then run this to clone it
+
+```bash
+VBoxManage clonevm "<your_vm_name>" --name "oracle_linux_nfs_server" --register
+```
