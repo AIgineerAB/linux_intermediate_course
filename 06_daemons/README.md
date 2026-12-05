@@ -13,6 +13,9 @@ Example
 | systemd     | system daemon        | PID 1, manages, starts and monitor other daemons  |
 | httpd/nginx | http daemon          | listen for web requests and serves websites pages |
 
+
+
+
 You can check some available daemons in your system and its description with this command
 
 ```bash
