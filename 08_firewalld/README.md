@@ -92,3 +92,4 @@ From oracle linux docs
 
 - [controlling firewalld service](https://docs.oracle.com/en/operating-systems/oracle-linux/9/firewall/firewall-ControllingtheFirewallService.html)
 - [zons and services](https://docs.oracle.com/en/operating-systems/oracle-linux/9/firewall/firewall-AboutZonesandServices.html#ol-fwl-zones-svcs)
+- [configuring firewalld zones](https://docs.oracle.com/en/operating-systems/oracle-linux/9/firewall/firewall-ConfiguringfirewalldZones.html#ol-config-firewall)
