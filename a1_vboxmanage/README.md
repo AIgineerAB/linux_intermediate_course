@@ -1,7 +1,9 @@
 # Appendix 1 - VBoxManage 
 
-<a href="" target="_blank">
-  <img src="https://github.com/kokchun/assets/blob/main/FOLDER_NAME/.png?raw=true" alt="DESCRIPTION" width="600">
+**manage disk size**
+
+<a href="https://youtu.be/f5LOB775kio" target="_blank">
+  <img src="https://github.com/kokchun/assets/blob/main/linux/vbox_disk.png?raw=true" alt="manage disk size with vbox" width="600">
 </a>
 
 In this lecture, we'll dive into the command tool VBoxManage to control our VMs inside of VirtualBox. The GUI is quite limited and varies from different operating systems. With the command line tool VBoxManage you get much more flexibility. 
