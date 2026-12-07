@@ -1,9 +1,7 @@
 # Vagrant to provision virtualbox VMs
 
-# Vagrant
-
-<a href="" target="_blank">
-  <img src="https://github.com/kokchun/assets/blob/main/FOLDER_NAME/.png?raw=true" alt="DESCRIPTION" width="600">
+<a href="https://youtu.be/RjSCvVZY_oI" target="_blank">
+  <img src="https://github.com/kokchun/assets/blob/main/linux/vagrant.png?raw=true" alt="vagrant iac" width="600">
 </a>
 
 ## Setup
@@ -16,7 +14,6 @@ brew install --cask virtualbox
 ```
 
 and in windows - download the [installer here](https://developer.hashicorp.com/vagrant/install#windows)
-
 
 Install ansible collection
 
