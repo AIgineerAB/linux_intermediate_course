@@ -38,3 +38,29 @@ Clean up the VMs
 ```bash
 vagrant destrof -f
 ```
+
+## Useful vagrant commands
+
+```bash
+# creates/starts all VMs
+vagrant up
+
+# just start one
+vagrant up <vm_name> 
+
+# shuts down VMs and keeping their states and disks
+vagrant halt 
+
+# check status
+vagrant status
+
+# status on all vagrant vms in my machine
+vagrant global-status
+
+# ssh into a vm 
+vagrant ssh <vm_name>
+
+
+# delete VMs
+vagrant destroy -f
+```
