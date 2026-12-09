@@ -147,7 +147,7 @@ Install nfs on the client side and mount it
 
 ```bash
 sudo dnf install -y nfs-utils
-sudo mkdir -p /mnt/share
+sudo mkdir -p /mnt/nfs/share
 sudo mount -t nfs 192.168.1.83:/srv/nfs/share /mnt/nfs/share
 ```
 
