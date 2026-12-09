@@ -148,7 +148,7 @@ Install nfs on the client side and mount it
 ```bash
 sudo dnf install -y nfs-utils
 sudo mkdir -p /mnt/nfs/share
-sudo mount -t nfs 192.168.1.83:/srv/nfs/share /mnt/nfs/share
+sudo mount -t nfs <server_ip>:/srv/nfs/share /mnt/nfs/share
 ```
 
 Make the mount permanent by adding this to `/etc/fstab`
