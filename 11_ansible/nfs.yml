@@ -70,12 +70,11 @@
 
     - name: Open NFS in firewalld
       ansible.posix.firewalld:
-        service: "{{ item }}"
+        service: nfs 
         permanent: true
         immediate: true
         state: enabled
-      loop: [nfs, mountd, rpc-bind]
-      when: firewalld_state.stdout == "active"
+      when: firewalld_state.stdout == "active" # runs first when firewalld is active
 
   handlers:
     - name: Re-export shares

@@ -12,16 +12,20 @@ Vagrant.configure("2") do |config|
     config.vm.define "nfs-server-iac" do |s|
         s.vm.hostname = "nfs-server-iac"
         s.vm.network "private_network", ip: "192.168.56.10"
-        # s.vm.provider "virtualbox" do |vb|
-        #     vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
-        # end
+        # for arm chip mac
+        # if you use intel mac or windows - comment away these coming 3 lines
+        s.vm.provider "virtualbox" do |vb|
+            vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
+        end
     end
 
     config.vm.define "nfs-client-iac" do |c|
         c.vm.hostname = "nfs-client-iac"
         c.vm.network "private_network", ip: "192.168.56.11"
-        # c.vm.provider "virtualbox" do |vb|
-        #     vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
-        # end
+        # for arm chip mac
+        # if you use intel mac or windows - comment away these coming 3 lines
+        c.vm.provider "virtualbox" do |vb|
+            vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
+        end
     end
 end
