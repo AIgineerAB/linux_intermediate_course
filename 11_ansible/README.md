@@ -57,6 +57,28 @@ sudo apt install -y ansible
 ansible --version
 ```
 
+## SSH keys windows 
+
+This is only for windows users as the ssh keys will have too permissive permissions for ansible. So start with copying the private key for server and client. In a linux VM such as Ubuntu via wsl in windows do the following  
+
+```bash
+mkdir ~/.ssh
+cp .vagrant/machines/nfs-server-iac/virtualbox/private_key ~/.ssh/server_key
+cp .vagrant/machines/nfs-client-iac/virtualbox/private_key ~/.ssh/client_key
+
+# restrict permissions
+chmod 600 ~/.ssh/server_key 
+chmod 600 ~/.ssh/client_key 
+```
+
+Now update your inventory ansible_ssh_private_key_file to point towards these new keys
+
+```bash
+nfs-server-iac ansible_host=192.168.56.10 ansible_ssh_private_key_file=~/.ssh/server_key
+nfs-client-iac ansible_host=192.168.56.11 ansible_ssh_private_key_file=~/.ssh/client_key
+```
+
+
 ## Run ansible
 
 ```bash
