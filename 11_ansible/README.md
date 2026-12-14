@@ -62,3 +62,7 @@ ansible --version
 ```bash
 ansible-playbook -i inventory.ini nfs.yml
 ```
+
+## Read more
+
+- [windows ansible guiode](https://medium.com/@redswitches/how-to-install-ansible-on-windows-1d26526fe40f)
